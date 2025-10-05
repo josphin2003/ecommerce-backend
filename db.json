@@ -1,0 +1,80 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Laptop",
+      "price": 1000,
+      "thumbnail": "https://dlcdnwebimgs.asus.com/files/media/d01e6a29-f052-47af-b8c0-795f722f62d7/images/Top-Rated-Laptops-for-Video-Editing-Best-picks-in-India.jpg",
+      "description": "A high-performance laptop with a sleek design."
+    },
+    {
+      "id": "2",
+      "title": "Phone",
+      "price": 500,
+      "thumbnail": "https://cdn.thewirecutter.com/wp-content/media/2025/08/BEST-ANDROID-PHONES-00980-2x1-1.jpg?width=2048&quality=75&crop=2:1&auto=webp",
+      "description": "Latest smartphone with a sleek design."
+    },
+    {
+      "id": "3",
+      "title": "Headphones",
+      "price": 200,
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Rockerz_650_pp_renders_main_banner.124.png?v=1740735495",
+      "description": "Enjoy your music in style and comfort with these lightweight, ergonomically designed headphones."
+    },
+    {
+      "id": "4",
+      "title": "Camera",
+      "price": 200,
+      "thumbnail": "https://i1.adis.ws/i/canon/ecom-camera-dept-dslr-19-800-as?w=940&bg=white&fmt=webp&qlt=80&sm=aspect&aspect=1:1",
+      "description": "Capture stunning high-resolution photos and videos effortlessly with this versatile camera, perfect for both amateur photographers and professionals."
+    },
+    {
+      "id": "5",
+      "title": "Speakers",
+      "price": 200,
+      "thumbnail": "https://i.rtings.com/assets/pages/jmrZwvBN/best-speakers-for-parties-medium.jpg?format=auto",
+      "description": " Powerful 10W stereo sound with a long-lasting battery for music on the go."
+    },
+    {
+      "id": "6",
+      "title": "Smart watches ",
+      "price": 200,
+      "thumbnail": "https://www.uniformwares.com/wp-content/uploads/2021/11/smart-watches-for-men.png",
+      "description": "A smartwatch is a portable, wrist-worn device that acts as an extension of your smartphone, keeping you connected, tracking your fitness, and offering extra features"
+    }
+  ],
+  "cart": [
+    {
+      "id": "1",
+      "title": "Laptop",
+      "price": 1000,
+      "thumbnail": "https://dlcdnwebimgs.asus.com/files/media/d01e6a29-f052-47af-b8c0-795f722f62d7/images/Top-Rated-Laptops-for-Video-Editing-Best-picks-in-India.jpg",
+      "description": "A high-performance laptop with a sleek design.",
+      "quantity": 1
+    },
+    {
+      "id": "1",
+      "title": "Laptop",
+      "price": 1000,
+      "thumbnail": "https://dlcdnwebimgs.asus.com/files/media/d01e6a29-f052-47af-b8c0-795f722f62d7/images/Top-Rated-Laptops-for-Video-Editing-Best-picks-in-India.jpg",
+      "description": "A high-performance laptop with a sleek design.",
+      "quantity": 1
+    }
+  ],
+  "wishlist": [
+    {
+      "id": "2",
+      "title": "Phone",
+      "price": 500,
+      "thumbnail": "https://cdn.thewirecutter.com/wp-content/media/2025/08/BEST-ANDROID-PHONES-00980-2x1-1.jpg?width=2048&quality=75&crop=2:1&auto=webp",
+      "description": "Latest smartphone."
+    },
+    {
+      "id": "4",
+      "title": "Camera",
+      "price": 200,
+      "thumbnail": "https://i1.adis.ws/i/canon/ecom-camera-dept-dslr-19-800-as?w=940&bg=white&fmt=webp&qlt=80&sm=aspect&aspect=1:1",
+      "description": "Capture stunning high-resolution photos and videos effortlessly with this versatile camera, perfect for both amateur photographers and professionals."
+    }
+  ]
+}
